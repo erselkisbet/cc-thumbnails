@@ -1,8 +1,26 @@
+<p align="center">
+  <img src="docs/header.png" alt="CC Thumbnails — creative file thumbnails, right in File Explorer" width="100%">
+</p>
+
 # CC Thumbnails
+
+<p align="center">
+  <a href="https://github.com/erselkisbet/cc-thumbnails/releases/download/v0.1.0/CCThumbnails-0.1.0-x64-Setup.exe"><b>⬇ Download installer</b></a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/erselkisbet/cc-thumbnails/releases/download/v0.1.0/CCThumbnails-0.1.0-x64-Portable.zip"><b>⬇ Download portable (zip)</b></a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/erselkisbet/cc-thumbnails/releases">All releases</a>
+  <br>
+  <sub>Version 0.1.0 · Windows 11 x64 · SHA-256 checksums are published next to each download</sub>
+</p>
 
 A small, open-source Windows Explorer thumbnail provider for Photoshop **PSD/PSB**, Illustrator **AI**, InDesign **INDD/INDT**, and adjacent preview images for Premiere **PRPROJ** and After Effects **AEP/AEPX/AET** projects, with a WinUI 3 settings window.
 
 > **Status:** 0.1.0 is an initial Windows 11 x64 preview. Photoshop and Illustrator support is the most tested. InDesign, Premiere and After Effects support is experimental and starts disabled; turn it on in the settings window. Installer and executables are not code-signed yet, so Windows SmartScreen may warn on first run.
+
+<p align="center">
+  <img src="docs/screenshot.png" alt="CC Thumbnails settings window with switches for Photoshop, Illustrator, InDesign, Premiere and After Effects" width="560">
+</p>
 
 ## What it does
 
@@ -16,10 +34,10 @@ A small, open-source Windows Explorer thumbnail provider for Photoshop **PSD/PSB
 
 ## Install and use
 
-Two downloads are offered on Releases (or build them yourself, see below):
+Two downloads are offered on [Releases](https://github.com/erselkisbet/cc-thumbnails/releases) (or build them yourself, see below):
 
-- **Installer** — `CCThumbnails-0.1.0-x64-Setup.exe`. Run it, then choose applications in **CC Thumbnails**. If CC Thumbnails is already installed, setup says so and offers to update or repair it, keeping your settings. If a portable copy is registered, setup takes over its registrations.
-- **Portable** — `CCThumbnails-0.1.0-x64-Portable.zip`. Extract it to a permanent folder, run `CC Thumbnails.exe` (the program files, including Windows App SDK language folders, live in its `app` subfolder), turn on the applications you want and choose **Apply changes**. Nothing is installed, but Windows still needs per-user (HKCU) registrations that point to the provider DLL in that folder. If you move the folder, choose **Apply changes** again from the new location. Before deleting it, use **Remove from Windows → Remove registrations**, then close Explorer windows (or sign out) so Windows releases the DLL.
+- **Installer** — [`CCThumbnails-0.1.0-x64-Setup.exe`](https://github.com/erselkisbet/cc-thumbnails/releases/download/v0.1.0/CCThumbnails-0.1.0-x64-Setup.exe). Run it, then choose applications in **CC Thumbnails**. If CC Thumbnails is already installed, setup says so and offers to update or repair it, keeping your settings. If a portable copy is registered, setup takes over its registrations.
+- **Portable** — [`CCThumbnails-0.1.0-x64-Portable.zip`](https://github.com/erselkisbet/cc-thumbnails/releases/download/v0.1.0/CCThumbnails-0.1.0-x64-Portable.zip). Extract it to a permanent folder, run `CC Thumbnails.exe` (the program files, including Windows App SDK language folders, live in its `app` subfolder), turn on the applications you want and choose **Apply changes**. Nothing is installed, but Windows still needs per-user (HKCU) registrations that point to the provider DLL in that folder. If you move the folder, choose **Apply changes** again from the new location. Before deleting it, use **Remove from Windows → Remove registrations**, then close Explorer windows (or sign out) so Windows releases the DLL.
 
 Then open a folder in File Explorer using medium, large, or extra-large icons. Explorer must have **Always show icons, never thumbnails** turned off. Its **Display file icon on thumbnails** option controls badges.
 
