@@ -1,0 +1,16 @@
+# Local toolchains, build output and installers
+.tools/
+.artifacts/
+dist/
+bin/
+obj/
+
+# IDE state
+.vs/
+.vscode/
+*.user
+*.suo
+
+# OS files
+Thumbs.db
+desktop.ini
